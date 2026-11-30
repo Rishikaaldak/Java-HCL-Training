@@ -1,2 +1,2 @@
-# Java-HCL-Training
+# Java-HCL-Training(Practice)
 Mini Hackathon
